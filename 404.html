@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Crypto Futures Fee Calculator (2026) — Compare & Save 20%</title>
+    <script>
+      (function () {
+        var routes = [
+          '/bybit-vs-binance-futures-fees',
+          '/mexc-vs-bybit-fees',
+          '/okx-vs-binance-fees',
+          '/bybit-vs-okx-fees',
+          '/okx-vs-mexc-fees',
+          '/binance-vs-mexc-fees',
+          '/bitget-vs-bybit-fees',
+          '/bitget-vs-binance-fees',
+          '/bitget-vs-okx-fees',
+          '/bitget-vs-mexc-fees',
+          '/bybit-vs-mexc-fees',
+          '/compare/bybit-vs-okx',
+          '/compare/okx-vs-bybit',
+          '/compare/bybit-vs-mexc',
+          '/compare/mexc-vs-bybit',
+          '/compare/okx-vs-mexc',
+          '/compare/mexc-vs-okx',
+          '/compare/binance-vs-bybit',
+          '/compare/bybit-vs-binance',
+          '/compare/binance-vs-okx',
+          '/compare/okx-vs-binance',
+          '/compare/binance-vs-mexc',
+          '/compare/mexc-vs-binance',
+          '/compare/bitget-vs-bybit',
+          '/compare/bybit-vs-bitget',
+          '/compare/bitget-vs-binance',
+          '/compare/binance-vs-bitget',
+          '/compare/bitget-vs-okx',
+          '/compare/okx-vs-bitget',
+          '/compare/bitget-vs-mexc',
+          '/compare/mexc-vs-bitget'
+        ]
+        var parts = location.pathname.replace(/\/+$/, '').split('/').filter(Boolean)
+        for (var i = 0; i < parts.length; i++) {
+          var route = '/' + parts.slice(i).join('/')
+          if (routes.indexOf(route) !== -1) {
+            var base = '/' + parts.slice(0, i).join('/')
+            if (base !== '/') base += '/'
+            location.replace(base + '#' + route + location.search)
+            return
+          }
+        }
+        var fallbackBase = parts.length ? '/' + parts.slice(0, -1).join('/') : ''
+        if (fallbackBase && fallbackBase !== '/') fallbackBase += '/'
+        else fallbackBase = '/'
+        location.replace(fallbackBase + '#/' + location.search)
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>

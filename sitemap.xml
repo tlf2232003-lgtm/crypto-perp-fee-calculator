@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/bybit-vs-binance-futures-fees</loc></url>
+  <url><loc>/mexc-vs-bybit-fees</loc></url>
+  <url><loc>/okx-vs-binance-fees</loc></url>
+  <url><loc>/bybit-vs-okx-fees</loc></url>
+  <url><loc>/okx-vs-mexc-fees</loc></url>
+  <url><loc>/binance-vs-mexc-fees</loc></url>
+  <url><loc>/bitget-vs-bybit-fees</loc></url>
+  <url><loc>/bitget-vs-binance-fees</loc></url>
+  <url><loc>/bitget-vs-okx-fees</loc></url>
+  <url><loc>/bitget-vs-mexc-fees</loc></url>
+  <url><loc>/compare/bybit-vs-okx</loc></url>
+  <url><loc>/compare/okx-vs-bybit</loc></url>
+  <url><loc>/compare/bybit-vs-mexc</loc></url>
+  <url><loc>/compare/mexc-vs-bybit</loc></url>
+  <url><loc>/compare/okx-vs-mexc</loc></url>
+  <url><loc>/compare/mexc-vs-okx</loc></url>
+  <url><loc>/compare/binance-vs-bybit</loc></url>
+  <url><loc>/compare/bybit-vs-binance</loc></url>
+  <url><loc>/compare/binance-vs-okx</loc></url>
+  <url><loc>/compare/okx-vs-binance</loc></url>
+  <url><loc>/compare/binance-vs-mexc</loc></url>
+  <url><loc>/compare/mexc-vs-binance</loc></url>
+  <url><loc>/compare/bitget-vs-bybit</loc></url>
+  <url><loc>/compare/bybit-vs-bitget</loc></url>
+  <url><loc>/compare/bitget-vs-binance</loc></url>
+  <url><loc>/compare/binance-vs-bitget</loc></url>
+  <url><loc>/compare/bitget-vs-okx</loc></url>
+  <url><loc>/compare/okx-vs-bitget</loc></url>
+  <url><loc>/compare/bitget-vs-mexc</loc></url>
+  <url><loc>/compare/mexc-vs-bitget</loc></url>
+  <url><loc>/bybit-vs-mexc-fees</loc></url>
+</urlset>
